@@ -5,6 +5,7 @@
 # Discussions 
 - All users will have the ability to chat with one another in a forum like manner
 - User will be able to ask other enthusiast for help regarding ways to go about changing a specific part
+- Users will be able to post photos of their builds for others to see as well
 
 # Posts
 - User has the ability to create new Posts
