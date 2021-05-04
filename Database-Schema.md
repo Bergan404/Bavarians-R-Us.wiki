@@ -1,2 +1,2 @@
-[Database Schema](https://dbdiagram.io/d/60808ecab29a09603d118ee0)
-![database schema](https://github.com/Bergan404/Bavarians-R-Us/blob/main/imagesForWiki/Screen%20Shot%202021-05-03%20at%205.25.49%20PM.png)
+## [Database Schema](https://dbdiagram.io/d/60808ecab29a09603d118ee0)
+![database schema](https://github.com/Bergan404/Bavarians-R-Us/blob/main/imagesForWiki/Screen%20Shot%202021-05-04%20at%208.27.41%20AM.png)
