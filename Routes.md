@@ -12,8 +12,8 @@
 ## API Routes
 - `/api/login` -> login page
 - `/api/signup` -> signup page
-- `/api/post` -> api to get all the product posting
-- `/api/post/<id>` -> get one specific post
+- `/api/posts` -> api to get all the product posting
+- `/api/posts/<id>` -> get one specific post
 - `/api/shoppingcart` -> get shopping cart data
-- `/api/discussion` -> get all the discussion posts
-- `/api/discussion/<id>` -> get one single discussion post
+- `/api/discussions` -> get all the discussion posts
+- `/api/discussions/<id>` -> get one single discussion post
