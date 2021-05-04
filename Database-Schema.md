@@ -27,3 +27,14 @@
   - `postId` references the `Posts` table
   - `Shopping Cart` can have **one** `User`
   - `Shopping Cart` can have **many** `Posts`
+
+- Category Table
+  - `Category` can have **many** `Posts`
+
+- Discussion Table
+  - `userId` references `Users` table
+  - `Discussion` can have **many** `Replies`
+
+- Reply Table
+  - `userId` references the `Users` table
+  - `discussionId` references the `Discussion` table
