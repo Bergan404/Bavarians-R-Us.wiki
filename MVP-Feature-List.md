@@ -18,12 +18,19 @@
 - Cart will update real time to let the user know the price in total
 - User will have the option to checkout and purchase their parts when necessary
 
+# Reviews
+- The user has the option of leaving a review for the seller about their part wether it be good or bad
+- The user will be able to leave a star rating
+
+# Replies
+- The user has the ability to leave replies on discussions for the user to see what people have to say
+- Users can reply to others replies in a thread type manner
+
 # BONUS: Search
 - User can search for specific parts or parts according to their year and model car
 
-# Reviews
-- The user has the option of leaving a review for the seller about their part wether it be good or bad
-- The user will be able to leave a star rating and upload photos of the parts
-
 # BONUS: Profile
 - User profile will only be there in case the user would like to change anything about their account that being the password or the picture
+
+# BONUS: Checkout
+- Users have the ability to checkout their cart and purchase the products that they have
